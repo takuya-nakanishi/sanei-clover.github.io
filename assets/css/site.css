@@ -1184,8 +1184,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   border-top: 1px solid var(--rule);
   border-bottom: 1px solid var(--rule);
 }
-@media (min-width: 480px) { .social { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 768px) { .social { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 480px) {
+  .social { grid-template-columns: repeat(2, 1fr); }
+  .social a:last-child:nth-child(odd) { grid-column: span 2; }
+}
+@media (min-width: 960px) {
+  .social { grid-template-columns: repeat(5, 1fr); }
+  .social a:last-child:nth-child(odd) { grid-column: auto; }
+}
 .social a {
   background: var(--paper);
   padding: 28px 22px;
