@@ -31,7 +31,7 @@
           <p class="section__intro reveal" data-stagger="2">Android アプリ「Works Table」が、利用者の情報をどこに保存し、どこへ送るかを定めます。</p>
         </header>
         <div class="privacy reveal">
-          <p class="privacy__meta">Last updated · 2026.12.22</p>
+          <p class="privacy__meta">Last updated · 2026.12.31</p>
           <p>株式会社サンエイクローバー（以下「当社」）は、当社が提供する Android アプリ「Works Table」（以下「本アプリ」）について、利用者の情報の取り扱いを以下のとおり定めます。本アプリは、顧客・商談・タスクなどを管理するサービス「Works Table」のサーバに接続して使うアプリです。</p>
 
           <h3 data-no="01">情報の行き先</h3>
@@ -58,7 +58,8 @@
           <ul>
             <li>通信（インターネットへの接続、通信状態の確認）: 接続先のサーバとのやり取りと、まだ送っていない変更を通信できるようになったときに送るために使います</li>
             <li>マイク: 利用者が録音を始めたときだけ使います。初めて録音するときに許可を求めます。録音中は、画面を閉じても録音を続けるための通知を表示し、利用者が止めると録音を終えます</li>
-            <li>通知: 録音中であることを示すために使います</li>
+            <li>通知: 録音中であることと、記録の期限を知らせるために使います</li>
+            <li>端末の起動の受け取り: 端末を再起動したあとに、期限の通知などの予定を設定し直すために使います</li>
           </ul>
           <p>名刺などの撮影には、端末のカメラのアプリか Google の撮影の画面を使い、利用者が撮った画像だけを受け取ります。画像や音声ファイルを選ぶときは、Android の選択画面で利用者が選んだものだけを読み取ります。端末内の写真やファイルを一括して読み取る権限は求めません。位置情報・連絡先にはアクセスしません。</p>
 
@@ -83,7 +84,7 @@
             <li>The App sends the user's records, images and audio only to the Works Table server whose URL the user enters. That server is operated by the user's organization, and data stored on it is handled under that organization's policies. Unless SANEi CLOVER, INC. operates that server, the App sends no user information to SANEi CLOVER, INC.</li>
             <li>The App stores on the device: the server URL, sign-in tokens issued by the server (encrypted with an Android Keystore key), a cached copy of the server data (including temporary copies of displayed images), changes and recordings not yet sent, and temporary files of photos taken (deleted after upload; photos you discard may remain in temporary storage until a later capture or uninstall). The App does not handle passwords; users sign in on the server's sign-in page in a browser.</li>
             <li>The App sends the user's operations (creating, editing and deleting records, input to the AI chat, images the user selects and attaches, business card photos and the text recognized on the device, audio the user records or selects, etc.) to the server over HTTPS.</li>
-            <li>Microphone: used only when the user starts a recording; permission is requested the first time. While recording, the App shows a notification so that recording can continue in the background until the user stops it. Notifications are used to show that a recording is in progress.</li>
+            <li>Microphone: used only when the user starts a recording; permission is requested the first time. While recording, the App shows a notification so that recording can continue in the background until the user stops it. Notifications are used to show that a recording is in progress and to remind the user of due dates. The App is notified when the device restarts so that it can reschedule these reminders.</li>
             <li>Photos are taken with the device's camera app or Google's document scanner screen, and the App receives only the pictures the user takes. The App reads only the images and audio files the user selects in Android's pickers. It does not request broad access to the device's photos or files, or access location or contacts.</li>
             <li>The App contains no advertising and does not track users. Business card scanning and text recognition use Google ML Kit. Images and recognized text are processed on the device and are not sent to Google. ML Kit may send diagnostic and usage information to Google, such as device model, OS version, app name and version, a per-installation identifier not intended to identify a person or device, performance metrics and error codes. See <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">ML Kit data disclosure</a>.</li>
             <li>Signing out deletes the data stored for that server and user and attempts to revoke the sign-in grant on the server when connected. If revocation could not be completed, the user can revoke it from the account page on the server. Uninstalling deletes all data the App stored. App data is excluded from device backups and transfers. Accounts are managed by the server operator and cannot be created in the App.</li>
